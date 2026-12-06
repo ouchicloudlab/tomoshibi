@@ -54,7 +54,11 @@ button:focus-visible{outline:2px solid var(--lamp);outline-offset:2px}
 <main class="wrap">
   <header>
     <h1>ともしびの島</h1>
-    <p>ドットRPG v1.3 ／ 約1〜2時間 ／ 制作：<a href="https://ouchicloudlab.github.io/tomoshibi/" target="_blank" rel="noopener">ほしあかり工房</a></p>
+    <p>ドットRPG v1.3 ／ 約1〜2時間 ／ 制作：<a href="https://ouchicloudlab.github.io/tomoshibi/" target="_blank" rel="noopener">ほしあかり工房</a><span id="shop" hidden> ／ <a id="shopA" target="_blank" rel="noopener">サントラ・オフライン版</a></span></p>
+    <script>
+    // 販売ページ（BOOTH・Gumroad）ができたら SHOP_URL に入れる。空のあいだはリンクを出さない。
+    (function(){var SHOP_URL='';if(!SHOP_URL)return;var a=document.getElementById('shopA');a.href=SHOP_URL;document.getElementById('shop').hidden=false;})();
+    </script>
   </header>
   <div class="screen"><canvas id="game" aria-label="ゲーム画面"></canvas></div>
   <div class="pad">

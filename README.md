@@ -20,7 +20,7 @@
 
 ## 応援・購入
 
-- サウンドトラック（全22曲）：準備中
+- サウンドトラック（全22曲・MP3）：[BOOTH](https://shushi-labo.booth.pm/items/9309890) ／ [Gumroad](https://cloudlabouchi.gumroad.com/l/isle-of-the-lamplight-ost)
 - オフライン版（1ファイル HTML、0円〜・応援つき）：[BOOTH](https://shushi-labo.booth.pm/items/9309807) ／ [Gumroad](https://cloudlabouchi.gumroad.com/l/isle-of-the-lamplight-offline)
 
 同じ工房の作品：[それは寿司ではない / That Is Not Sushi](https://ouchicloudlab.github.io/not-sushi/)（流れてくる皿を寿司かどうか判定する、約10分のブラウザゲーム）

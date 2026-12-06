@@ -26,3 +26,6 @@
 同じ工房の作品：[それは寿司ではない / That Is Not Sushi](https://ouchicloudlab.github.io/not-sushi/)（流れてくる皿を寿司かどうか判定する、約10分のブラウザゲーム）
 
 制作：ほしあかり工房（Hoshiakari Works）
+
+同じ運営者の無料計算サイト：[けいさん工房](https://keisan-kobo.github.io/)
+
